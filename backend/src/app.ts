@@ -8,7 +8,7 @@ app.use(cookieParser());
 app.use(express.json());
 
 app.get("/", (req: Request, res: Response) => {
-  res.json({ message: "Hello, world!" });
+  res.json({ message: "Server is running!" });
 });
 
 app.use((err: Error, req: Request, res: Response, next: NextFunction) => {
